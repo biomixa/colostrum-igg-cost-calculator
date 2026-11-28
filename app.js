@@ -30,6 +30,7 @@ function read(){
     return o;
   });
 }
+var touched=false;
 function calc(){
   var daily=Number(f.elements.daily.value)||0,ps=read(),rows=[];
   ps.forEach(function(o){
@@ -56,8 +57,9 @@ function calc(){
   $('tbl').innerHTML=h;
   $('pick').textContent=ok.length<2?'Fill in price and size for at least two products to compare them.':'"Lowest" only means lowest among the products you entered. It says nothing about quality.';
   $('live').textContent=ok.length+' products compared.';
+  if(!touched)return;
   var p=new URLSearchParams();p.set('daily',f.elements.daily.value);ps.forEach(function(o,k){p.set('p'+k,JSON.stringify(o))});
   history.replaceState(null,'',location.pathname+'?'+p.toString());
 }
-f.addEventListener('input',calc);f.addEventListener('change',calc);calc();
+var go=function(){touched=true;calc()};f.addEventListener('input',go);f.addEventListener('change',go);calc();
 })();
