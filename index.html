@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Colostrum IgG Cost Calculator: compare price per gram of IgG</title>
+<meta name="description" content="Compare colostrum powders and capsules by what you actually get: price per gram of colostrum, price per gram of IgG and cost per day. Enter the numbers from your own labels.">
+<link rel="canonical" href="https://biomixa.github.io/colostrum-igg-cost-calculator/">
+<meta name="theme-color" content="#f7f3ea">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BIOMIXA">
+<meta property="og:title" content="Colostrum IgG Cost Calculator">
+<meta property="og:description" content="Compare colostrum powders and capsules by what you actually get: price per gram of colostrum, price per gram of IgG and cost per day. Enter the numbers from your own labels.">
+<meta property="og:url" content="https://biomixa.github.io/colostrum-igg-cost-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,700&display=swap">
+<link rel="stylesheet" href="bmx.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Colostrum IgG Cost Calculator",
+ "url": "https://biomixa.github.io/colostrum-igg-cost-calculator/",
+ "description": "Compare colostrum powders and capsules by what you actually get: price per gram of colostrum, price per gram of IgG and cost per day. Enter the numbers from your own labels.",
+ "applicationCategory": "FinanceApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "isAccessibleForFree": true,
+ "inLanguage": "en-US",
+ "license": "https://opensource.org/licenses/MIT",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "BIOMIXA",
+  "url": "https://biomixa.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "BIOMIXA",
+  "url": "https://biomixa.com/"
+ }
+}
+</script>
+</head>
+<body>
+<a class="bmx-skip" href="#tool">Skip to the tool</a>
+<header class="bmx-wrap bmx-bar bmx-noprint">
+  <a class="bmx-logo" href="https://biomixa.com/" aria-label="BIOMIXA home"><img src="favicon.svg" width="30" height="30" alt="">BIOMIXA</a>
+  <a href="https://biomixa.com/blogs/news">Colostrum guides</a>
+</header>
+<main>
+<div class="bmx-wrap bmx-hero">
+  <h1>Colostrum IgG Cost Calculator</h1>
+  <p class="bmx-lead">Jars, pouches and capsules come in different sizes, serving sizes and IgG percentages, so the sticker price says little. Put in up to three products from their labels and compare the price per gram of colostrum, per gram of IgG and per day.</p>
+</div>
+
+<div class="bmx-wrap bmx-section" id="tool">
+  <form id="f" novalidate aria-label="Products to compare">
+    <div class="bmx-card bmx-field">
+      <label class="bmx-num" style="max-width:340px"><span>How much colostrum you take a day</span><span class="bmx-inp"><input type="number" inputmode="decimal" min="0.1" max="100" step="any" name="daily" value="2"><i>g / day</i></span></label>
+      <p class="bmx-hint">Use the same amount for every product, so the daily cost compares like with like. 2 g is a common label serving.</p>
+    </div>
+    <div class="bmx-nums" id="prods" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px"></div>
+  </form>
+
+  <section class="bmx-card" style="margin-top:20px" aria-labelledby="res-h">
+    <h2 id="res-h">Side by side</h2>
+    <p class="bmx-sr" role="status" aria-live="polite" id="live"></p>
+    <div class="bmx-scroll" tabindex="0" role="region" aria-label="Comparison table"><table class="bmx-tbl" id="tbl"></table></div>
+    <p class="bmx-hint" id="pick"></p>
+  </section>
+</div>
+
+<section class="bmx-wrap bmx-section bmx-prose" aria-labelledby="how-h">
+  <h2 id="how-h">How it is worked out</h2>
+  <ul>
+    <li><strong>Colostrum in the container</strong>: for powder, the net weight. For capsules, capsules × mg per capsule ÷ 1,000.</li>
+    <li><strong>Price per gram of colostrum</strong> = price ÷ grams in the container. Include shipping and any discount you really get.</li>
+    <li><strong>IgG in the container</strong> = grams × IgG % ÷ 100. <strong>Price per gram of IgG</strong> = price ÷ grams of IgG.</li>
+    <li><strong>Cost per day</strong> = price per gram × the daily amount at the top. <strong>Days it lasts</strong> = grams ÷ daily amount.</li>
+  </ul>
+  <h2>Read the IgG number with care</h2>
+  <p>IgG is the most-discussed antibody in bovine colostrum, which is why many labels print a percentage. Not every label does, and labs do not all measure it the same way, so two labels with the same figure may not be directly comparable. If a brand lists IgG, it is fair to ask for a certificate of analysis from an outside lab (more on that in <a href="https://biomixa.com/blogs/news/third-party-testing">what third-party testing means for colostrum</a>). Leave the field empty if a label gives no figure; the calculator still compares price per gram.</p>
+  <p>Price per gram of IgG is one useful number, not the whole picture. Collection time, the cows' diet, how the powder is dried and what else is in the container matter too. Our guide <a href="https://biomixa.com/blogs/news/colostrum-price-per-serving">What does colostrum really cost?</a> walks through a worked example, and <a href="https://biomixa.com/blogs/news/reading-a-colostrum-label">How to read a colostrum label</a> covers serving size, fillers and IgG claims.</p>
+  <p class="bmx-note">The prefilled products are made-up examples, not real brands. Replace them with the labels you are comparing.</p>
+</section>
+
+</main>
+<footer class="bmx-wrap bmx-foot">
+  <p class="bmx-fda"><strong>Disclaimer.</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Not medical advice — talk to your doctor, especially if pregnant, nursing, or allergic to dairy.</p>
+  <p class="bmx-made">Made by BIOMIXA, the team behind <a href="https://biomixa.com/">biomixa.com</a> and its grass-fed bovine colostrum powder.</p>
+  <p>Free and open source (MIT). No sign-up, no cookies, no tracking. Anything you type stays in your browser.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
